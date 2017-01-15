@@ -51,6 +51,8 @@ A. 今のところ動きません。
 
 ##ファイル・フォルダ一覧画面
 
+C:\Eclipse\eclipse\jre\src.zip/com/sun/corba/se/PortableActivationIDL/Activator.java というパスが表示されているのがお分かりでしょうか。このように、zipファイルの中のファイルは、区切り文字「\」と「/」が混在したパスとして一行で表示されます。
+
 ![File / Folder Menu (Compressed File)](https://raw.githubusercontent.com/wiki/n-i-e/deepfolderview/images/filefoldermenu-with-compressed-files.png)
 
 ![File / Folder Menu (Duplicated Files)](https://raw.githubusercontent.com/wiki/n-i-e/deepfolderview/images/filefoldermenu-with-duplicates.png)
