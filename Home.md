@@ -55,6 +55,8 @@ C:\Eclipse\eclipse\jre\src.zip/com/sun/corba/se/PortableActivationIDL/Activator.
 
 ![File / Folder Menu (Compressed File)](https://raw.githubusercontent.com/wiki/n-i-e/deepfolderview/images/filefoldermenu-with-compressed-files.png)
 
+Num Duplicatesが113と表示されています。これは、 C:\cygwin64\bin\git.exe と同じ大きさ・同じ内容のファイルが113個あるという意味になります。ただし、ハードリンクかどうかは判別しませんので、ハードリンクも同じ内容のファイルと扱われます。
+
 ![File / Folder Menu (Duplicated Files)](https://raw.githubusercontent.com/wiki/n-i-e/deepfolderview/images/filefoldermenu-with-duplicates.png)
 
 ##ファイル重複の詳細
