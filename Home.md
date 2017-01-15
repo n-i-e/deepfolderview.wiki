@@ -36,6 +36,7 @@ Windows10で動作確認しております。配布版zipファイルには32bit
 Javaではありますが、MacやLinuxでは動きません。
 
 Q. 64bit版JREでは動くのか。
+
 A. 今のところ動きません。
 
 ## screenshots
